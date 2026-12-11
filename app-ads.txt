@@ -1,0 +1,2 @@
+# app-ads.txt — 0x200lab
+# LevelPlay 대시보드에서 받은 줄로 이 파일을 바꿔 주세요 (github-pages.md 참고).
